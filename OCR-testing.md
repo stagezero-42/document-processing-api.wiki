@@ -1,4 +1,4 @@
-That's great progress! Now that the basic OCR functionality is working for simple, clear images, it's time to test its robustness and the effectiveness of the preprocessing and OCR parameter options.
+Once the basic OCR functionality is working for simple, clear images, it's time to test its robustness and the effectiveness of the preprocessing and OCR parameter options.
 
 Here's a list of suggested tests, categorized for clarity. You'll need a variety of test images for these.
 
